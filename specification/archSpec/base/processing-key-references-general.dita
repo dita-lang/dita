@@ -24,7 +24,7 @@
                 including the special processing for the <xmlatt>xml:lang</xmlatt>,
                     <xmlatt>dir</xmlatt>, and <xmlatt>translate</xmlatt> attributes. <ph
                     rev="review-keys">For details, see <xref
-                        keyref="attribute-resolution-during-conref"/>.</ph></p>
+                        keyref="attribute-resolution-during-keyref"/>.</ph></p>
         </section>
         <section id="keys-and-condproc">
             <title>Keys and conditional processing</title>

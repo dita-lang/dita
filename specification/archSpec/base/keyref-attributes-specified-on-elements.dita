@@ -23,10 +23,10 @@
   <p>The attribute specifications on the resolved element are drawn from both the key-referencing
       element and the key-defining element, according to the following priority:</p>
   <ol>
-   <li>All attributes as specified on the key-referencing element, except for attributes set to
+    <li>All attributes as specified on the key-referencing element, except for attributes set to
         "-dita-use-conref-target".</li>
-   <li>All attributes as specified on the key-defining element except the <xmlatt>id</xmlatt>
-        attribute.</li>
+    <li>All attributes as specified on the key-defining element except the <xmlatt>keys</xmlatt>,
+        <xmlatt>processing-role</xmlatt>, and <xmlatt>id</xmlatt> attributes.</li>
    <li>The <xmlatt>xml:lang</xmlatt> attribute has special treatment as described in <xref
      href="xmllang.dita"/>.</li>
   </ol>
